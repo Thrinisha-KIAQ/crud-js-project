@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+    <header class="bg-violet-700 text-white p-5">
+        <h1 class="text-2xl font-bold text-center">
+            Employee Management System
+        </h1>
+    </header>
+
+    <div class="container mx-auto p-6">
+
+        <div class="bg-white p-6 rounded-lg shadow mb-8">
+
+            <h2 class="text-xl font-bold mb-4">Add Employee</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+                <input type="text" placeholder="Employee Name" id="name"
+                class="border p-3 rounded w-full">
+
+                <input type="email" placeholder="Email Address" id="email"
+                class="border p-3 rounded w-full">
+
+                <input type="text" placeholder="Phone Number" id="phone"
+                class="border p-3 rounded w-full">
+
+                <input type="text" placeholder="Job Position" id="position"
+                class="border p-3 rounded w-full">
+
+            </div>
+
+            <button id="saveBtn" onclick="saveEmployee()"
+            class="bg-violet-700 text-white px-6 py-2 rounded mt-5">
+                Add Employee
+            </button>
+
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow mb-8">
+
+            <h2 class="text-xl font-bold mb-4">Employee Details</h2>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+
+                    <thead>
+                        <tr class="bg-violet-100">
+                            <th class="p-3">ID</th>
+                            <th class="p-3">Name</th>
+                            <th class="p-3">Email</th>
+                            <th class="p-3">Phone number</th>
+                            <th class="p-3">Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="employeeTable"></tbody>
+
+                </table>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="bg-violet-700 text-white text-center p-4 mt-8">
+        <p>@2026 Employee Management System</p>
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,280 @@
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.navbar {
+    background-color: #24113f;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    color: #d9b8ff !important;
+    font-size: 25px;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: #d9b8ff !important;
+}
+
+.hero-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(
+        135deg,
+        #24113f,
+        #56318a,
+        #9b72cf
+    );
+    color: white;
+    padding: 120px 0 60px;
+}
+
+.hero-section h1 {
+    font-size: 55px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.hero-section h1 span {
+    color: #e0c3ff;
+}
+
+.hero-section h3 {
+    margin-bottom: 20px;
+}
+
+.hero-text {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 550px;
+}
+
+.profile-image {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 8px solid #d9b8ff;
+    box-shadow: 0 0 30px #c9a5ff;
+}
+
+.btn-purple {
+    background-color: #8b5ac7;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    border: none;
+    text-decoration: none;
+}
+
+.btn-purple:hover {
+    background-color: #61349b;
+    color: white;
+}
+
+.section-padding {
+    padding: 85px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 35px;
+    font-weight: bold;
+    color: #56318a;
+    margin-bottom: 50px;
+}
+
+.light-bg {
+    background-color: #f6f0ff;
+}
+
+.about-image {
+    width: 100%;
+    border-radius: 15px;
+}
+
+#about h3 {
+    color: #56318a;
+    margin-bottom: 20px;
+}
+
+#about p {
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.info-card {
+    background-color: white;
+    padding: 30px;
+    border-left: 5px solid #8b5ac7;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #ddd;
+    height: 100%;
+}
+
+.info-card h4 {
+    color: #56318a;
+    margin-bottom: 20px;
+}
+
+.skill-card {
+    background-color: white;
+    padding: 30px 15px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #e5d8f5;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    background-color: #56318a;
+    color: white;
+}
+
+.skill-card h4 {
+    font-weight: bold;
+}
+
+.project-card {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #ddd;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+}
+
+.project-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.project-card h4 {
+    color: #56318a;
+    font-weight: bold;
+}
+
+.project-card p {
+    line-height: 1.7;
+}
+
+.project-tag {
+    display: inline-block;
+    background-color: #eee2ff;
+    color: #56318a;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin: 3px;
+}
+
+.contact-box {
+    max-width: 600px;
+    background-color: #f6f0ff;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #ddd;
+}
+
+.form-control {
+    padding: 13px;
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    border-color: #8b5ac7;
+    box-shadow: 0 0 5px #c9a5ff;
+}
+
+.footer {
+    background-color: #24113f;
+    color: white;
+    text-align: center;
+    padding: 35px 10px;
+}
+
+.footer h4 {
+    color: #d9b8ff;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        text-align: center;
+    }
+
+    .hero-section h1 {
+        font-size: 38px;
+    }
+
+    .hero-section h3 {
+        font-size: 22px;
+    }
+
+    .hero-text {
+        margin: auto auto 25px;
+    }
+
+    .profile-image {
+        width: 220px;
+        height: 220px;
+    }
+
+    .section-title {
+        font-size: 29px;
+    }
+
+    .contact-box {
+        padding: 20px;
+    }
+}
+.contact-info {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.contact-info h2 {
+    color: #56318a;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.contact-item {
+    background-color: #f6f0ff;
+    padding: 15px;
+    margin: 15px auto;
+    max-width: 400px;
+    border-radius: 10px;
+}
+
+.contact-item h4 {
+    color: #8b5ac7;
+    font-weight: bold;
+}
+
+.contact-item p {
+    color: #333;
+    margin-bottom: 0;
+}
